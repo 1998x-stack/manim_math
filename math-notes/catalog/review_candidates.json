@@ -1,0 +1,983 @@
+{
+  "schema_version": "1.0.0",
+  "source_commit": "313f1c0b2265640651795ec4ea65b91886c6ffb3",
+  "legacy_video_candidates": [
+    {
+      "source_path": "videos/AbsoluteValueProblem.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/AbsoluteValueProblem.mp4",
+      "source_name": "AbsoluteValueProblem",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/AppleDistributionProblem.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/AppleDistributionProblem.mp4",
+      "source_name": "AppleDistributionProblem",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/AppleDistributionProblem1.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/AppleDistributionProblem1.mp4",
+      "source_name": "AppleDistributionProblem1",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/BigNumberCalculation.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/BigNumberCalculation.mp4",
+      "source_name": "BigNumberCalculation",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/CandyDifferenceProblem.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/CandyDifferenceProblem.mp4",
+      "source_name": "CandyDifferenceProblem",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/ChickenRabbitProblem.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/ChickenRabbitProblem.mp4",
+      "source_name": "ChickenRabbitProblem",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/ChocolateDistribution.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/ChocolateDistribution.mp4",
+      "source_name": "ChocolateDistribution",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/CircumcenterProof.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/CircumcenterProof.mp4",
+      "source_name": "CircumcenterProof",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/DecimalMultiplication.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/DecimalMultiplication.mp4",
+      "source_name": "DecimalMultiplication",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/DistributiveLawProblem.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/DistributiveLawProblem.mp4",
+      "source_name": "DistributiveLawProblem",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/DivisibleBy11.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/DivisibleBy11.mp4",
+      "source_name": "DivisibleBy11",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/EquationSolving.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/EquationSolving.mp4",
+      "source_name": "EquationSolving",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/FactoringProblem.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/FactoringProblem.mp4",
+      "source_name": "FactoringProblem",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/FermatPointConstruction.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/FermatPointConstruction.mp4",
+      "source_name": "FermatPointConstruction",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/FunctionSymmetry.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/FunctionSymmetry.mp4",
+      "source_name": "FunctionSymmetry",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/GaussSumMethod.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/GaussSumMethod.mp4",
+      "source_name": "GaussSumMethod",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/GeneralHorseProblem.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/GeneralHorseProblem.mp4",
+      "source_name": "GeneralHorseProblem",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/HalfAngleModel.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/HalfAngleModel.mp4",
+      "source_name": "HalfAngleModel",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/InscribedAngleTheorem.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/InscribedAngleTheorem.mp4",
+      "source_name": "InscribedAngleTheorem",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/InverseProportionFunction.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/InverseProportionFunction.mp4",
+      "source_name": "InverseProportionFunction",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/LinearEquationSolver.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/LinearEquationSolver.mp4",
+      "source_name": "LinearEquationSolver",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/LinearFunction.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/LinearFunction.mp4",
+      "source_name": "LinearFunction",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/MathCleverCalculation.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/MathCleverCalculation.mp4",
+      "source_name": "MathCleverCalculation",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/MathProblemSolution.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/MathProblemSolution.mp4",
+      "source_name": "MathProblemSolution",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/MathProblemsScene.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/MathProblemsScene.mp4",
+      "source_name": "MathProblemsScene",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/MathSimplification.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/MathSimplification.mp4",
+      "source_name": "MathSimplification",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/NeuralNetworkGradient.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/NeuralNetworkGradient.mp4",
+      "source_name": "NeuralNetworkGradient",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/PerpendicularDiameter.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/PerpendicularDiameter.mp4",
+      "source_name": "PerpendicularDiameter",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/ProductInvarianceSimplification.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/ProductInvarianceSimplification.mp4",
+      "source_name": "ProductInvarianceSimplification",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/ProductUnchangedProblem.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/ProductUnchangedProblem.mp4",
+      "source_name": "ProductUnchangedProblem",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/PythagoreanTheorem.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/PythagoreanTheorem.mp4",
+      "source_name": "PythagoreanTheorem",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/QuadraticFunction.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/QuadraticFunction.mp4",
+      "source_name": "QuadraticFunction",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/RepeatingNines.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/RepeatingNines.mp4",
+      "source_name": "RepeatingNines",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/RotationBasics.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/RotationBasics.mp4",
+      "source_name": "RotationBasics",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/TelescopingSeries.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/TelescopingSeries.mp4",
+      "source_name": "TelescopingSeries",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/TelescopingSumForKids.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/TelescopingSumForKids.mp4",
+      "source_name": "TelescopingSumForKids",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/TriangleCentroidProof.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/TriangleCentroidProof.mp4",
+      "source_name": "TriangleCentroidProof",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/TriangleExcenter.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/TriangleExcenter.mp4",
+      "source_name": "TriangleExcenter",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/TriangleFiveCenters.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/TriangleFiveCenters.mp4",
+      "source_name": "TriangleFiveCenters",
+      "status": "needs_semantic_mapping"
+    },
+    {
+      "source_path": "videos/勾股定理证明.mp4",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/videos/%E5%8B%BE%E8%82%A1%E5%AE%9A%E7%90%86%E8%AF%81%E6%98%8E.mp4",
+      "source_name": "勾股定理证明",
+      "status": "needs_semantic_mapping"
+    }
+  ],
+  "advanced_geometry_reference_documents": [
+    {
+      "source_path": "docs/math/geometry/triangle_famous_lines_zh.md",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/docs/math/geometry/triangle_famous_lines_zh.md",
+      "headings": [
+        "Encyclopedia of Triangle Centers (ETC) 中的经典直线",
+        "1. 欧拉线 (Euler Line)",
+        "2. 辛梅松线/对边中点线 (Simson Line)",
+        "3. 布洛卡轴 (Brocard Axis)",
+        "4. 勒莫恩轴/对称中线轴 (Lemoine Axis)",
+        "5. 纳格尔线 (Nagel Line)",
+        "6. 垂足轴/正交轴 (Orthic Axis)",
+        "7. 基普特双曲线 (Kiepert Hyperbola)",
+        "8. 施泰纳直线相关线",
+        "9. 其他重要直线",
+        "9.1 中线 (Medians)",
+        "9.2 高线 (Altitudes)",
+        "9.3 角平分线 (Angle Bisectors)",
+        "9.4 中垂线 (Perpendicular Bisectors)",
+        "9.5 对称中线 (Symmedians)",
+        "10. 直线间的关系",
+        "参考资料"
+      ],
+      "status": "reference_only"
+    },
+    {
+      "source_path": "docs/math/geometry/triangle_famous_points_zh.md",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/docs/math/geometry/triangle_famous_points_zh.md",
+      "headings": [
+        "Encyclopedia of Triangle Centers (ETC) 中的经典中心点",
+        "前言",
+        "1. 经典四心",
+        "1.1 内心 (Incenter) - X(1)",
+        "1.2 重心 (Centroid) - X(2)",
+        "1.3 外心 (Circumcenter) - X(3)",
+        "1.4 垂心 (Orthocenter) - X(4)",
+        "2. 其他重要的古典中心点",
+        "2.1 九点圆圆心 (Nine-point Center) - X(5)",
+        "2.2 对称点/辛梅松点/勒莫恩点 (Symmedian Point / Lemoine Point) - X(6)",
+        "2.3 热尔岗点 (Gergonne Point) - X(7)",
+        "2.4 纳格尔点 (Nagel Point) - X(8)",
+        "2.5 中点三角形中心 (Mittenpunkt) - X(9)",
+        "2.6 Spieker 中心 - X(10)",
+        "2.7 费尔巴哈点 (Feuerbach Point) - X(11)",
+        "3. 特殊的三角形中心点",
+        "3.1 费马点/托里切利点 (Fermat Point / Torricelli Point) - X(13) 和 X(14)",
+        "3.2 布洛卡点 (Brocard Points) - 第一和第二布洛卡点",
+        "3.3 等动点 (Isodynamic Points)",
+        "3.4 阿波罗尼斯点 (Apollonius Point) - X(181)",
+        "3.5 De Longchamps 点 - X(20)",
+        "3.6 Schiffler 点 - X(21)",
+        "3.7 Exeter 点 - X(22)",
+        "4. 坐标系统",
+        "4.1 三线坐标 (Trilinear Coordinates)",
+        "4.2 重心坐标 (Barycentric Coordinates)",
+        "5. 三角形中心的分类",
+        "5.1 按定义方式分类",
+        "5.2 按坐标表达式分类",
+        "6. 重要的共轭关系",
+        "6.1 等角共轭 (Isogonal Conjugate)",
+        "6.2 等张共轭 (Isotomic Conjugate)",
+        "6.3 补点和反补点 (Complement and Anticomplement)",
+        "7. 共线性和共点性",
+        "7.1 重要的共线点组",
+        "7.2 塞瓦定理 (Ceva's Theorem)",
+        "8. 应用领域",
+        "9. 现代发展",
+        "10. 著名几何学家",
+        "参考资料",
+        "附录: ETC 前100个中心点快速参考"
+      ],
+      "status": "reference_only"
+    },
+    {
+      "source_path": "docs/math/geometry/三角形中心术语表与坐标系统.md",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/docs/math/geometry/%E4%B8%89%E8%A7%92%E5%BD%A2%E4%B8%AD%E5%BF%83%E6%9C%AF%E8%AF%AD%E8%A1%A8%E4%B8%8E%E5%9D%90%E6%A0%87%E7%B3%BB%E7%BB%9F.md",
+      "headings": [
+        "三角形中心百科全书 (Encyclopedia of Triangle Centers) 参考资料",
+        "一、坐标系统",
+        "1.1 三线坐标 (Trilinear Coordinates)",
+        "1.2 重心坐标 (Barycentric Coordinates)",
+        "1.3 实际坐标 (Actual Coordinates)",
+        "二、Conway 符号系统",
+        "2.1 基本 Conway 符号",
+        "2.2 圆半径",
+        "2.3 Brocard 角",
+        "三、核心术语定义",
+        "3.1 三角形中心 (Triangle Center)",
+        "3.2 双心点对 (Bicentric Pair)",
+        "3.3 等角共轭 (Isogonal Conjugate)",
+        "3.4 等距共轭 (Isotomic Conjugate)",
+        "四、特殊三角形",
+        "4.1 中线三角形 (Medial Triangle)",
+        "4.2 垂足三角形 (Orthic Triangle / Pedal Triangle of Orthocenter)",
+        "4.3 切线三角形 (Tangential Triangle)",
+        "4.4 Cevian 三角形",
+        "4.5 Anticevian 三角形",
+        "4.6 外接三角形 (Excentral Triangle)",
+        "4.7 补三角形 (Anticomplementary Triangle)",
+        "五、共点与共线",
+        "5.1 Ceva 定理与 Ceva 点",
+        "5.2 重合点 (Cevapoint)",
+        "5.3 交叉共轭 (Cross Conjugate)",
+        "5.4 共线关系 (Collinearity)",
+        "六、代数运算",
+        "6.1 三线乘法 (Trilinear Multiplication)",
+        "6.2 重心乘法 (Barycentric Multiplication)",
+        "6.3 线性组合",
+        "七、特殊直线与圆",
+        "7.1 Euler 线",
+        "7.2 垂轴 (Orthic Axis)",
+        "7.3 三线极线 (Trilinear Polar)",
+        "7.4 九点圆 (Nine-Point Circle)",
+        "7.5 Brocard 圆",
+        "八、命名约定",
+        "8.1 经典名称",
+        "8.2 星名命名",
+        "8.3 编号系统",
+        "九、重要不等式与恒等式",
+        "9.1 三角形不等式",
+        "9.2 半径关系",
+        "十、现代发展",
+        "10.1 计算机时代",
+        "10.2 ETC 的发展",
+        "10.3 相关资源",
+        "十一、高级概念",
+        "11.1 共轭类型",
+        "11.2 透视 (Perspectivity)",
+        "11.3 等距嵌套 (Cevian Nest)",
+        "十二、记号总结",
+        "12.1 标准记号",
+        "12.2 希腊字母",
+        "参考文献"
+      ],
+      "status": "reference_only"
+    },
+    {
+      "source_path": "docs/math/geometry/特殊三角形与共轭理论.md",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/docs/math/geometry/%E7%89%B9%E6%AE%8A%E4%B8%89%E8%A7%92%E5%BD%A2%E4%B8%8E%E5%85%B1%E8%BD%AD%E7%90%86%E8%AE%BA.md",
+      "headings": [
+        "三角形中心百科全书 (Encyclopedia of Triangle Centers) 高级专题",
+        "一、特殊三角形大全",
+        "1.1 基于原三角形顶点的派生三角形",
+        "(1) 中线三角形 (Medial Triangle)",
+        "(2) 垂足三角形 / 垂三角形 (Orthic Triangle)",
+        "(3) 接触三角形 (Contact Triangle / Intouch Triangle)",
+        "(4) 外接三角形 (Excentral Triangle)",
+        "(5) 切线三角形 (Tangential Triangle)",
+        "1.2 补三角形与反三角形",
+        "(6) 补三角形 (Complementary Triangle)",
+        "(7) 反补三角形 (Anticomplementary Triangle)",
+        "1.3 Cevian 族三角形",
+        "(8) Cevian 三角形",
+        "(9) Anticevian 三角形",
+        "(10) 垂足三角形 (Pedal Triangle)",
+        "(11) Antipedal 三角形",
+        "1.4 同心圆族三角形",
+        "(12) 外切三角形 (Extangents Triangle)",
+        "(13) 内切三角形 (Intangents Triangle)",
+        "1.5 特殊构造三角形",
+        "(14) Napoleon 三角形",
+        "(15) Fermat 三角形",
+        "(16) Brocard 三角形",
+        "二、共轭理论深入",
+        "2.1 等角共轭 (Isogonal Conjugate)",
+        "定义与性质",
+        "重要等角共轭对",
+        "等角共轭的应用",
+        "2.2 等距共轭 (Isotomic Conjugate)",
+        "定义与性质",
+        "重要等距共轭对",
+        "2.3 其他共轭类型",
+        "(1) 补共轭 (Complement)",
+        "(2) 反补共轭 (Anticomplement)",
+        "(3) Aleph 共轭",
+        "(4) Beth 共轭",
+        "(5) Gimel, He, Waw, Zayin 共轭",
+        "三、透视理论",
+        "3.1 透视三角形",
+        "定义",
+        "Desargues 定理",
+        "3.2 透视中心的计算",
+        "3.3 常见透视关系",
+        "四、Central Triangles（中心三角形）",
+        "4.1 定义",
+        "4.2 例子",
+        "五、圆与圆锥曲线",
+        "5.1 重要的圆",
+        "(1) 外接圆 (Circumcircle)",
+        "(2) 内切圆 (Incircle)",
+        "(3) 九点圆 (Nine-Point Circle)",
+        "(4) 旁切圆 (Excircles)",
+        "(5) Brocard 圆",
+        "(6) Bevan 圆 (Excentral Circle)",
+        "(7) Spieker 圆",
+        "5.2 圆锥曲线",
+        "Steiner 椭圆",
+        "Kiepert 双曲线",
+        "Jerabek 双曲线",
+        "Feuerbach 双曲线",
+        "六、特殊点的性质集",
+        "6.1 反射性质",
+        "6.2 中点性质",
+        "6.3 共线关系",
+        "七、内切圆上的点",
+        "7.1 定义",
+        "7.2 例子",
+        "八、对心点对的深入研究",
+        "8.1 Brocard 点详解",
+        "8.2 其他双心点对",
+        "九、构造方法",
+        "9.1 经典尺规作图",
+        "9.2 现代构造",
+        "十、应用与问题",
+        "10.1 最优化问题",
+        "10.2 几何不等式",
+        "十一、历史与发展",
+        "11.1 古典时期（公元前至18世纪）",
+        "11.2 现代发展（19-20世纪）",
+        "11.3 21世纪",
+        "十二、研究方向",
+        "12.1 当前研究领域",
+        "12.2 未解问题",
+        "十三、工具与资源",
+        "13.1 在线工具",
+        "13.2 软件",
+        "十四、教育意义",
+        "14.1 教学应用",
+        "14.2 研究训练",
+        "参考文献与资源"
+      ],
+      "status": "reference_only"
+    }
+  ],
+  "geometry_reference_assets": [
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(1)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(1)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(10)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(10)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(100)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(100)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(11)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(11)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(12)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(12)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(13)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(13)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(14)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(14)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(15)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(15)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(16)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(16)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(17)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(17)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(18)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(18)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(19)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(19)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(2)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(2)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(20)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(20)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(21)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(21)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(22)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(22)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(23)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(23)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(24)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(24)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(25)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(25)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(26)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(26)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(27)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(27)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(28)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(28)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(29)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(29)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(3)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(3)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(30)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(30)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(31)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(31)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(32)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(32)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(33)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(33)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(34)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(34)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(35)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(35)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(36)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(36)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(37)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(37)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(38)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(38)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(39)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(39)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(4)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(4)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(40)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(40)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(41)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(41)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(42)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(42)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(43)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(43)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(44)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(44)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(45)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(45)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(46)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(46)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(47)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(47)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(48)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(48)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(49)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(49)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(5)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(5)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(50)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(50)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(51)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(51)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(52)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(52)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(53)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(53)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(54)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(54)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(55)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(55)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(56)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(56)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(57)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(57)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(58)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(58)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(59)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(59)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(6)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(6)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(60)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(60)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(61)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(61)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(62)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(62)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(63)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(63)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(64)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(64)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(65)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(65)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(66)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(66)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(67)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(67)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(68)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(68)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(69)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(69)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(7)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(7)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(70)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(70)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(71)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(71)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(72)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(72)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(73)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(73)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(74)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(74)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(75)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(75)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(76)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(76)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(77)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(77)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(78)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(78)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(79)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(79)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(8)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(8)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(80)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(80)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(81)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(81)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(82)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(82)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(83)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(83)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(84)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(84)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(85)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(85)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(86)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(86)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(87)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(87)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(88)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(88)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(89)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(89)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(9)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(9)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(90)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(90)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(91)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(91)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(92)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(92)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(93)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(93)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(94)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(94)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(95)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(95)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(96)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(96)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(97)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(97)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(98)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(98)-ETC.ggb",
+      "status": "reference_only"
+    },
+    {
+      "source_path": "files/GGB_Drucker_1-100/X(99)-ETC.ggb",
+      "source_url": "https://github.com/1998x-stack/manim_math/blob/313f1c0b2265640651795ec4ea65b91886c6ffb3/files/GGB_Drucker_1-100/X(99)-ETC.ggb",
+      "status": "reference_only"
+    }
+  ],
+  "notes": "Review candidates, not verified curriculum items; some overlap main catalog."
+}
