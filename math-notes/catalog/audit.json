@@ -1,0 +1,58 @@
+{
+  "source_commit": "313f1c0b2265640651795ec4ea65b91886c6ffb3",
+  "tree_entries": 8432,
+  "tree_truncated": false,
+  "formal_directory_count": 522,
+  "formal_grade_json_rows": 519,
+  "formal_directory_additions": 3,
+  "formal_description_files": 521,
+  "duplicate_aggregate_excluded": {
+    "path": "files/chuzhong.json",
+    "rows": 199
+  },
+  "records": 661,
+  "unique_ids": 661,
+  "by_stage": {
+    "小学": 325,
+    "初中": 203,
+    "高中": 121,
+    "跨学段": 12
+  },
+  "by_topic_type": {
+    "curriculum": 522,
+    "olympiad": 114,
+    "exploration": 19,
+    "a_level": 6
+  },
+  "formal_by_stage": {
+    "小学": 211,
+    "初中": 200,
+    "高中": 111
+  },
+  "formal_by_grade": {
+    "一年级": 34,
+    "二年级": 27,
+    "三年级": 25,
+    "四年级": 45,
+    "五年级": 40,
+    "六年级": 100,
+    "七年级": 49,
+    "八年级": 51,
+    "九年级": 40,
+    "高一": 37,
+    "高二": 38,
+    "高三": 36
+  },
+  "null_description_count": 106,
+  "planned_only_count": 106,
+  "source_paths_present_in_tree": 661,
+  "legacy_video_candidates": 40,
+  "reference_documents": 4,
+  "reference_assets": 100,
+  "csv_columns": 40,
+  "csv_rows": 661,
+  "csv_roundtrip": "passed",
+  "json_unique_ids": "passed",
+  "math_review": "not performed; source descriptions preserved without mathematical correctness claim",
+  "scope_limit": "No full source-level inspection of every scene or video, no independent textbook completeness claim."
+}
