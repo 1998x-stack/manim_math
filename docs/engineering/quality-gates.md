@@ -28,3 +28,9 @@ python assets/build_catalog.py
 ```
 
 `tools/check_repository.py` 仅检查它显式列出的结构/镜像/分类约束，不会全面爬取 Markdown 相对链接、验证数学证明、检查视频或媒体许可。`assets/build_catalog.py` 是写操作，务必审阅索引差异。完整画质检查依赖具备字体、LaTeX、Manim、FFmpeg 的渲染环境和关键帧人工审核，轻量 CI 不等价替代。`external/euler_line.py` 的退化三角形行为仍需专门回归测试；不能因为本次文档检查通过就视为已解决。
+
+## 数据与可发布构建门禁
+
+新生产链额外执行 `python tools/library.py check`：Topic v2、Scene/Artifact 注册表、双向关系、依赖 DAG、旧 ID/路径、派生视图、publication 和证据绑定均须通过。每项 pass 对应证据 SHA256 和当前源码/成片输入 SHA256；输入变化会失效。published 需唯一成片、权利来源、日期与实际 ffprobe。校验不会替代本页既有的数学、低清渲染、代表帧和音轨审核。
+
+`python tools/build_site.py` 生成完整 `_site` 并检查内部链接，不重新从目录猜选源码/视频。生成目录必须有所有权清单，拒绝覆盖未知文件。`tests/browser_library_smoke.py` 在真实项目子路径检查搜索、筛选、稳定知识点页、键盘和手机布局；本机通过不代表线上部署或历史 URL 已验收。

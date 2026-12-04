@@ -39,3 +39,7 @@ doc.md
 .opencode/skills/manim_math_skill/
 .opencode/skills/notion-client-skill/
 .opencode/skills/planning-with-files/
+
+# Reproducible generated sites and migration/build workspaces
+_site/
+.build/

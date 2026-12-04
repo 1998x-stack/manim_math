@@ -6,6 +6,8 @@
 
 核对受众、单一学习目标、教材版本（如已知）、先修知识、现有 `description.json` / `prompt.md` / `storyboard.md` / Scene；历史通用模板不可凌驾于已核实的数学条件。按 `curriculum-prompt-suite` Skill 分离课程数据、视觉偏好、当前交付要求与待核验项。记录真实源码与 Scene 类名，不以文件名或 Python 文件中第一个类作为判断依据。
 
+使用 `python tools/library.py inspect <ID>` 定位原资料与候选源码；新作品用 `scaffold <ID> --write` 创建选定版本。脚手架的空数学规格是待填写输入，不是校验通过记录。原有课题局部修复可继续在原路径进行，不为套新目录强制复制。
+
 ## A. 数学规格
 
 明确已知、定义、变量及量纲、定义域、非退化约束、结论与反例；为每个会在动画中展示的数学事实提供证明/来源与可测断言。把近似演示与严格证明分开；角的方向、交点、面积、分母和参数边界应在实际构型中验证。输出供 Scene 消费的数学规格；数学不成立时不继续制作断言性成片。
@@ -29,6 +31,8 @@
 ## F. 生产、后期和发布
 
 示例：`manim -qh --resolution 1080,1920 path/to/scene.py ActualSceneClass`。后期处理前确认媒体许可、输入列表、视频和音轨、目标名称及不会覆盖既有文件；不要把会全仓库递归寻找 MP4 的历史脚本当作安全的单作品流水线。用 `ffprobe` 等方式核实输出时长、编码、分辨率、音轨，关联 scene/topic 与 artifact，再比较更新前后的画廊 ID、URL 和条目选择结果。移动路径必须先走[迁移流程](../architecture/migration.md)。
+
+清单中的 pass 必须绑定实际证据文件与当前源码/成片哈希；修改输入后重新审核，不能沿用旧通过状态。published 还要求权利来源、唯一成片、日期与真实 ffprobe。完成后运行 `python tools/library.py catalog --write`、`python tools/library.py check`、`python tools/build_site.py`；浏览器核验见 `site/README.md`。构建不会自动执行数学证明或 Manim 渲染。
 
 ## 最小交接记录
 

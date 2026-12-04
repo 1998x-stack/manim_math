@@ -5,6 +5,7 @@ on:
     paths:
       - '初中/**/*.py'
       - 'tools/audit_junior_gotchas.py'
+      - 'scripts/audits/audit_junior_gotchas.py'
       - 'tools/tests/test_junior_round2_contract.py'
       - '.github/workflows/junior-round2-validate.yml'
   push:
@@ -27,6 +28,8 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /tools/audit_junior_gotchas.py
+            scripts/__init__.py
+            scripts/audits
             /tools/tests/test_junior_round2_contract.py
             /初中/**/*.py
       - uses: actions/setup-python@v5

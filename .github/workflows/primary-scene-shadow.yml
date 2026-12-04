@@ -6,6 +6,7 @@ on:
       - '小学/**/*.py'
       - 'catalog/primary-scene-overrides.json'
       - 'tools/audit_primary_sources.py'
+      - 'scripts/audits/audit_primary_sources.py'
       - 'tools/primary_scene_shadow.py'
       - 'tests/test_audit_primary_sources.py'
       - 'tests/test_primary_scene_shadow.py'
@@ -35,6 +36,8 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             tools/audit_primary_sources.py
+            scripts/__init__.py
+            scripts/audits
             tools/primary_scene_shadow.py
             tests/test_audit_primary_sources.py
             tests/test_primary_scene_shadow.py

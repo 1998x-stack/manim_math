@@ -243,18 +243,17 @@ def compute_stats(levels: list[dict]) -> dict:
 
 
 def main():
-    levels = [
-        scan_curriculum_level(ROOT / "小学", "xiaoxue", "小学"),
-        scan_curriculum_level(ROOT / "初中", "chuzhong", "初中"),
-        scan_curriculum_level(ROOT / "高中", "gaozhong", "高中"),
-        scan_external(ROOT / "external"),
-    ]
-    stats = compute_stats(levels)
-    catalog = {"levels": levels, "stats": stats}
-
-    out = ROOT / "assets" / "catalog.json"
-    out.write_text(json.dumps(catalog, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Wrote {out} — {stats['totalTopics']} topics, {stats['totalWithVideo']} with video")
+    # Historical discovery helpers remain importable for audits and old callers.
+    # Production output comes solely from the explicit library contract.
+    sys.path.insert(0, str(ROOT))
+    from scripts.library.repository import Repository
+    from scripts.library.gallery import catalog_bytes
+    from scripts.library.storage import atomic_write
+    repository = Repository.open(ROOT)
+    repository.require_valid(check_gallery=False)
+    output = ROOT / 'assets/catalog.json'
+    atomic_write(output, catalog_bytes(ROOT, repository.topics))
+    print(f'Wrote {output} from canonical mappings and validated publications')
 
 
 if __name__ == "__main__":

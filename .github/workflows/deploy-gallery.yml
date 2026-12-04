@@ -1,10 +1,17 @@
-name: Deploy Gallery to GitHub Pages
+name: Build and deploy validated math library
 
 on:
   push:
     branches: [main]
     paths:
       - 'assets/**'
+      - 'data/**'
+      - 'schemas/**'
+      - 'site/**'
+      - 'scripts/**'
+      - 'tools/library.py'
+      - 'tools/build_site.py'
+      - 'videos/**'
       - '小学/**/*.py'
       - '初中/**/*.py'
       - '高中/**/*.py'
@@ -28,20 +35,15 @@ jobs:
       - uses: actions/checkout@v4
         with:
           lfs: false
-
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
-      - name: Build catalog
-        run: python assets/build_catalog.py
-
-      - name: Prepare Pages artifact
-        run: |
-          mkdir -p _site
-          cp assets/index.html _site/
-          cp assets/catalog.json _site/
-
+      - name: Install validation dependencies
+        run: python -m pip install -r scripts/requirements.txt
+      - name: Validate authority, evidence, compatibility and derived views
+        run: python tools/library.py check
+      - name: Build complete static library and compatible gallery
+        run: python tools/build_site.py
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
 

@@ -19,6 +19,8 @@ class LibraryTests(unittest.TestCase):
         shutil.copytree(ROOT/'schemas',self.root/'schemas')
         (self.root/'data/topics').mkdir(parents=True)
         (self.root/'data/views').mkdir()
+        (self.root/'data/scenes').mkdir()
+        (self.root/'data/artifacts').mkdir()
         (self.root/'data/taxonomy.json').write_bytes((ROOT/'data/taxonomy.json').read_bytes())
         self.topic=copy.deepcopy(load_topics(ROOT)[0]);self.topic['legacy_ids']=[];self.topic['legacy_paths']=[]
         self.topic['prerequisite_ids']=[];self.topic['successor_ids']=[]

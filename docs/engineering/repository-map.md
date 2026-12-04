@@ -1,48 +1,27 @@
-# 仓库文件地图与交付物职责
+# 仓库文件地图
 
-当前已实现的数据与作品分离见[知识库架构](../architecture/library-architecture.md)；下文保留原有架构/迁移记录。新生产数据使用 `data/`，旧课程和媒体路径保持兼容。
-
-此页描述现有仓库中已经观察到的目录及一类知识点的典型文件组合，不声称对全部历史文件做过逐一审计。根目录快速开始见[README](../../README.md)；目标领域模型见[架构](../architecture/architecture.md)。
-
-## 根目录与变更边界
-
-| 路径 | 当前角色 | 变更原则 |
+| 分组 | 路径 | 职责与变更边界 |
 | --- | --- | --- |
-| `小学/`、`初中/`、`高中/` | 旧有课程内容树：年级/学期/章节/知识点，包含源码和媒体 | 已有源码、视频及知识点路径仍是有效入口；不得仅为统一命名批量移动 |
-| `external/` | 独立数学专题和多种 Manim 场景 | 不从所在目录推断年级或是否证明了某个定理 |
-| `assets/` | `build_catalog.py` 生成展示索引，`index.html` 提供画廊，`catalog.json` 为当前输出 | 修改索引逻辑前记录现有 ID、URL、条目选择策略及差异 |
-| `catalog/` | 分类词表、未来 Topic 示例和文档迁移记录 | 示例 schema 与现行画廊 catalog 不同，不能直接替换 |
-| `docs/` | 体系化规范、历史 Prompt、数学研究、技术参考 | 区分历史记录与现行执行契约；旧路径跳转仍需保留 |
-| `skills/source/` | Skills 唯一事实源 | 变更后同步三种 Agent 的原生 `SKILL.md` 镜像 |
-| `.codex/skills/`、`.opencode/skills/`、`.claude/skills/` | 独立可读取的 Skills 镜像 | 不在镜像中单独改内容，使用 `tools/sync_skills.py` |
-| `tools/`、`.github/workflows/` | 结构检查、Skills 同步、索引审计、部署自动化 | 增新内容路径前先检查索引扫描范围与部署触发路径 |
-| `files/`、`videos/`、`*.sh`、根目录媒体 | 历史资源和维护脚本 | 未审阅前不执行全仓库媒体处理、清理或删除 |
+| 权威数据 | `data/topics/`、`data/scenes/`、`data/artifacts/`、`data/taxonomy.json` | 知识点、Scene 候选、历史媒体和词表；保持稳定 ID 和双向关联 |
+| 数据契约 | `schemas/` | Topic v2、Scene、Artifact、publication 的 JSON Schema |
+| 派生数据 | `data/views/` | 自动生成 CSV 和所有权清单，禁止手改；`tools/library.py views` 重建 |
+| 迁移与旧契约 | `data/migrations/`、`data/legacy/`、`data/import-report.json` | 明确版本、逐文件前后哈希、旧 ID/URL；导入快照不作实时生产统计 |
+| 新视频作品 | `videos/<stage>/<track>/<ID>/<language>/<platform>/` | 每版本独立数学规格、分镜、源码、审核证据、清单和视频产物；只创建选中版本 |
+| 历史课程 | `小学/`、`初中/`、`高中/`、`external/` | 原 Prompt、description、分镜、Scene、视频；保留原路径，修改数学与素材须专项验收 |
+| 历史输入与媒体 | `files/`、`videos/*.mp4`、课程就地媒体、独立专题媒体 | 原始资源；来源、权利和关联不明时明确待审，不凭名称删除 |
+| 历史模型资料 | `catalog/` | 早期分类示例、文档迁移、Prompt 索引及 Scene 覆盖表；不与新权威记录双向自动同步 |
+| 稳定 CLI | `tools/` | 数据、站点、技能同步、原渲染入口；旧 audit 命令保留兼容壳 |
+| 实现 | `scripts/library/`、`scripts/audits/` | 数据与交付服务、只读审计实现；旧带写入修复脚本仍按原入口单独审查 |
+| 页面壳 | `site/`、`assets/index.html` | 新知识库的静态模板/CSS/JS、旧画廊；不保存知识点正文 |
+| 派生画廊 | `assets/catalog.json` | 固定旧记录＋明确已审核版本，由统一适配器生成 |
+| 可发布构建 | `_site/` | 知识库、稳定知识点页、旧画廊与已审核作品的完整部署目录；不提交 |
+| 构建工作区 | `.build/` | 生成或迁移试运行；不提交，不替代审核证据原件 |
+| Skill 源 | `skills/source/` | 课程与视频两个自包含入口的唯一维护源 |
+| Skill 镜像 | `.codex/`、`.opencode/`、`.pi/`、`.claude/skills/` | 通过 `tools/sync_skills.py` 同步完整包，不独立编辑 |
+| 文档 | `docs/architecture/`、`curriculum/`、`math/`、`prompts/`、`engineering/`、`reviews/` | 当前设计、课程、数学、Prompt、工程、历史证据分开；根 README 为操作入口 |
+| 测试与 CI | `tests/`、`tools/tests/`、`.github/workflows/` | 数据/迁移/领域回归、工具回归、真实浏览器、构建与发布 |
+| 根 Shell | `install_manim.sh`、`concat_mp4.sh`、`find_finish_mp4.sh`、`clean_pycache.sh` | 历史环境安装、带写入后期、清单、清理；不能作整库默认流水线，本次不运行 |
 
-## 典型知识点目录：从文件到证据
+新视频目录按 `input.json` → `math-spec.json` → `storyboard.md` → Scene → preview/render/final → `review.md`/evidence → `publication.json` 表达生产链，只有清单记录状态，不能从文件数量或 `_finish` 后缀推断完成。
 
-以下实例为 `小学/一年级/上册/第一章-10以内数的认识/001数一数/`，各知识点目录**可能缺少其中任一文件**。
-
-| 文件 | 用途 | 审核重点 |
-| --- | --- | --- |
-| `description.json` | 课程与知识点描述、相关概念、公式与动画候选组件 | 年级、学期、教材来源是否属实；公式条件、组件名称是否可用 |
-| `prompt.md` | 历史生成需求，常包含大段共享模板及 `<problem>` | 分离当前作品特有需求与通用/过时要求；见[Prompt 规范](../prompts/authoring.md) |
-| `storyboard.md` | 镜头、数学结论、对象生命周期、时间与转场 | 每一数学结论何时建立、何处验证，是否出现对象遮挡/遗留 |
-| `*.py` | Manim Scene 与辅助计算/对象构建代码 | 找到实际 `Scene` 子类和 `construct()`；不能把第一个 Python 类当成 Scene |
-| `*.mp4` | 原始渲染或其他历史视频 | 核对具体文件和关联 Scene，不能只按后缀断言来源 |
-| `*_finish.mp4` | 通常是后期处理过的成片 | 比较时长、音轨、版权、输出名称及当前索引选择逻辑 |
-
-其他可能出现 `verify_geometry.py`、图片、音频、PDF、局部脚本或多个 Scene；出现与否不代表验证已经执行。目标是把**数学命题、Scene、媒体 Artifact、实际 Build 记录**作为独立的关联对象，而不是依赖同目录文件的数量或排序。参见[目标数据模型](../architecture/architecture.md)。
-
-## 目前的索引/发布链路
-
-`小学|初中|高中|external` 中的源码与视频 → `assets/build_catalog.py` → `assets/catalog.json` → `assets/index.html` → `.github/workflows/deploy-gallery.yml`。索引生成器目前具有基于路径和首个文件/类的启发式选择，存在辅助类被误识别、多个视频匹配不确定的风险；详情见[审计记录](../architecture/audit.md)。
-
-对于新目录、新 Scene 类、多视频目录或路径迁移：先建立显式映射，保存迁移前 catalog，完成源路径/视频 URL/ID 差异审查后才修改索引与部署监听。除非完成前后端联调，**不要将目标 Topic manifest schema 直接替换当前 `assets/catalog.json`**。
-
-## 安全审查清单
-
-- 文档改动：检查相对链接、原有入口、Skills 镜像以及仓库结构；不需要也不应顺手重新处理视频。
-- 场景改动：记录真实源码路径/类名、数学条件、静态与数值/符号测试、Manim 版本、低清预览及关键帧检查。
-- 媒体/迁移改动：确认输入输出列表、资源权利、旧索引与新索引差异、回退路径；不可用语法检查代替画质验收。
-
-检查命令和证据要求见[质量门禁](quality-gates.md)，Skill 路由见[Skills 总览](../../skills/README.md)。
+`assets/build_catalog.py` 保留原函数供历史审计调用，CLI 已转向统一数据服务。站点构建不重新猜选某个目录中的第一个 Python 类或 MP4；历史文档中提到的扫描式生产链属于旧实现。详见[系统架构](../architecture/architecture.md)。

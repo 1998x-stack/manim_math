@@ -5,6 +5,7 @@ on:
     paths:
       - "初中/九年级/**"
       - "tools/audit_grade9.py"
+      - "scripts/audits/audit_grade9.py"
       - "tools/tests/test_audit_grade9.py"
       - "tools/tests/test_grade9_proportions.py"
       - "tools/tests/test_grade9_similarity_concept.py"
@@ -31,6 +32,8 @@ jobs:
             /初中/九年级/**/*.py
             /初中/九年级/**/description.json
             /tools/audit_grade9.py
+            scripts/__init__.py
+            scripts/audits
             /tools/tests/test_audit_grade9.py
             /tools/tests/test_grade9_proportions.py
             /tools/tests/test_grade9_similarity_concept.py

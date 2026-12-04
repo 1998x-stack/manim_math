@@ -537,6 +537,7 @@ body::after {
 </style>
 </head>
 <body>
+<a href="library/index.html" style="display:block;padding:12px 24px;color:#e6c87c;background:#151b24">进入知识库 · 按稳定知识点查找与审核视频版本</a>
 
 <!-- Top Bar -->
 <div class="topbar">
@@ -566,6 +567,9 @@ const REPO_BRANCH = 'main';
 
 function videoUrl(relPath) {
   if (!relPath) return '';
+  if (/^videos\/(primary|junior|senior|cross-level)\//.test(relPath)) {
+    return new URL(relPath, location.href).href;
+  }
   const isGitHubPages = location.hostname.endsWith('.github.io');
   if (isGitHubPages) {
     const encoded = relPath.split('/').map(encodeURIComponent).join('/');
@@ -608,9 +612,9 @@ function selectLevel(idx) {
 function renderStatsBar() {
   const s = CATALOG.stats;
   document.getElementById('statsBar').innerHTML = `
-    <div class="stat"><b>${s.totalTopics}</b> topics</div>
-    <div class="stat"><b>${s.totalWithVideo}</b> videos</div>
-    <div class="stat"><b>${Math.round(s.totalWithVideo / s.totalTopics * 100)}%</b> complete</div>
+    <div class="stat"><b>${s.totalTopics}</b> entries</div>
+    <div class="stat"><b>${s.totalWithVideo}</b> video references</div>
+    <div class="stat"><b>${Math.round(s.totalWithVideo / s.totalTopics * 100)}%</b> with video links</div>
   `;
 }
 
@@ -691,7 +695,7 @@ function renderChapter(lv, grade, sem, ch) {
     </div>
     <div class="chapter-heading">
       <h2>${ch.name}</h2>
-      <div class="ch-meta"><b>${vidCount}</b> / ${ch.topics.length} videos available</div>
+      <div class="ch-meta"><b>${vidCount}</b> / ${ch.topics.length} video references</div>
     </div>
     <div class="topic-grid">
   `;
@@ -786,7 +790,7 @@ function renderOverview() {
         <div class="overview-card">
           <div class="ov-label">Videos</div>
           <div class="ov-number">${stats.withVideo}</div>
-          <div class="ov-detail">${pct}% complete</div>
+          <div class="ov-detail">${pct}% with video links</div>
           <div class="progress-bar-wrap">
             <div class="progress-bar-fill" style="width:${pct}%"></div>
           </div>

@@ -6,6 +6,7 @@ on:
       - '小学/一年级/**'
       - 'tests/test_grade_one_*.py'
       - 'tools/audit_grade_one.py'
+      - 'scripts/audits/audit_grade_one.py'
       - '.github/workflows/grade-one-quality.yml'
   workflow_dispatch:
 
@@ -28,6 +29,8 @@ jobs:
             小学/一年级/**/storyboard.md
             tests/test_grade_one_*.py
             tools/audit_grade_one.py
+            scripts/__init__.py
+            scripts/audits
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'

@@ -1,0 +1,145 @@
+{
+  "baseline": "db84bfa",
+  "counts": {
+    "artifacts": 1054,
+    "scenes": 582,
+    "topics": 675
+  },
+  "files": [
+    {
+      "after_sha256": "bd31c6b39d3b42135f4a2b55a83cb5ba2726f6129ae39627d1408a4757eca79e",
+      "before_sha256": null,
+      "from": null,
+      "to": "data/artifacts/legacy.jsonl"
+    },
+    {
+      "after_sha256": "c83d08c1c2d78acc5cb721814fcbda89810f9ebc8a6cd7d8f5e11e1a2f9cfd0b",
+      "before_sha256": null,
+      "from": null,
+      "to": "data/legacy/gallery.json"
+    },
+    {
+      "after_sha256": "fe5a7c2de4f34147f2c731f21135623bf5d2305888b2d7fda1e7e4ab8d596100",
+      "before_sha256": null,
+      "from": null,
+      "to": "data/scenes/legacy.jsonl"
+    },
+    {
+      "after_sha256": "f04dbf06f882bdf0d8a92f426c3decd89860957be4bc32c53e141e6956b42cd5",
+      "before_sha256": "66f4e2b354220b0bb97a7ce493eb58f8519e8b2dedd59aa9ae7979702264d8f0",
+      "from": "data/topics/cross-level/exploration.jsonl",
+      "to": "data/topics/cross-level/exploration.jsonl"
+    },
+    {
+      "after_sha256": "35a264bdc8092bfe0b4d83be461ad171d148b5d21b3e41a9b9e3f509fdc02c72",
+      "before_sha256": "7af00f9d594cbc05221c1f67260011a856fddb6e5b7f6d68ba621fecb99ab706",
+      "from": "data/topics/cross-level/legacy.jsonl",
+      "to": "data/topics/cross-level/legacy.jsonl"
+    },
+    {
+      "after_sha256": "be0ec0a1fe5f3981734ea82b09fe3a6a8795d39843ab0308e6e4f9d6a62badd5",
+      "before_sha256": "a58816a63f5e1de1546a251f6686232ed406b0aef3d69ccca432a097387b87ac",
+      "from": "data/topics/junior/exploration.jsonl",
+      "to": "data/topics/junior/exploration.jsonl"
+    },
+    {
+      "after_sha256": "da0b8d2a279760fa65cf1180c88fece58a3bfb574a5e4f1bbb71a66873340d50",
+      "before_sha256": "a6c0b42eab9f6fa3b8b849fa4c1ebfbdda6113e1a052ffa2d14c607915d25486",
+      "from": "data/topics/junior/g06.jsonl",
+      "to": "data/topics/junior/g06.jsonl"
+    },
+    {
+      "after_sha256": "4cb9253dc3c8378f44b546ccec4f505f5ebb4c6c0d93ce179d58913c1f6faa90",
+      "before_sha256": "c180da2b4bb3dcdc52631d9257876805cb9efd785858940b573e5bd4ec8daebc",
+      "from": "data/topics/junior/g07.jsonl",
+      "to": "data/topics/junior/g07.jsonl"
+    },
+    {
+      "after_sha256": "4421c37afbb7f095fe2d9d643b5ed3233486ef004fe6ac36744d1bb1cc2e396b",
+      "before_sha256": "19e00e15ed89f4c22019f85bcc86d4590aaa3de4f0b178d9993bd004bc560c67",
+      "from": "data/topics/junior/g08.jsonl",
+      "to": "data/topics/junior/g08.jsonl"
+    },
+    {
+      "after_sha256": "9a3fd32b3902d99e0183079f96e5305cad2877805447601c53364c8c9d12ae31",
+      "before_sha256": "880745f11d05ff13c505260903b3c69a01937dcb44c8b551d3a1aa8ff86a694f",
+      "from": "data/topics/junior/g09.jsonl",
+      "to": "data/topics/junior/g09.jsonl"
+    },
+    {
+      "after_sha256": "96281d3ca2491a5fda1626f99e55c5c2c20ebede6fc3ae9e2d8f95d56eb28800",
+      "before_sha256": "64fda9cb000bdfcf3ae9af1ba11d5b028fa480feef232f0937929cda9c6dea6b",
+      "from": "data/topics/primary/g01.jsonl",
+      "to": "data/topics/primary/g01.jsonl"
+    },
+    {
+      "after_sha256": "73530f892c6d8e92944dc90aadd4ef8484de1339152ea8192fc17b6a847e5967",
+      "before_sha256": "21ee78f8f3344a3bb14ed73a9559ee7990bcafa6cc5203bfbcb2611e296d6164",
+      "from": "data/topics/primary/g02.jsonl",
+      "to": "data/topics/primary/g02.jsonl"
+    },
+    {
+      "after_sha256": "c7d4f7c07ea2761d5142b08a652bad104212e4e16f98bdf17d6e2fbeef068548",
+      "before_sha256": "34a5a4fea02007cfb7eae3cc15dcbd4c638232ae67044a69fb4b670cef60a11e",
+      "from": "data/topics/primary/g03.jsonl",
+      "to": "data/topics/primary/g03.jsonl"
+    },
+    {
+      "after_sha256": "0a82be7d0c82fd8eed0a8231d49d6549d1454f7387e127c115207d70b2988c1e",
+      "before_sha256": "5f1464d5ae5550fd8867b82bc2d2f0f92e337d956b362d464b57d86441aabc2c",
+      "from": "data/topics/primary/g04.jsonl",
+      "to": "data/topics/primary/g04.jsonl"
+    },
+    {
+      "after_sha256": "ebb0ed2a01f0a0375d13e17bef579f5f1d6675c6757c0d9977674e1ae5879117",
+      "before_sha256": "4105f5121356afe57f6883a228c76edb89df7e94b819c3960bd6e7f73d64bcba",
+      "from": "data/topics/primary/g05.jsonl",
+      "to": "data/topics/primary/g05.jsonl"
+    },
+    {
+      "after_sha256": "1af80df4a04543950394c7931747ef5a549f3f95af1d1aa30810500ba1b682b1",
+      "before_sha256": "783a98886ce119b5af7c8d1e991a31ac756d884e1bc7c9e0cc1f07676d8a2d33",
+      "from": "data/topics/primary/g06.jsonl",
+      "to": "data/topics/primary/g06.jsonl"
+    },
+    {
+      "after_sha256": "f95d49c295565c4ce6200debeb86e872c8263b5fc9a5241dab7e272c4b4c06c2",
+      "before_sha256": "ec11d7152c41d33803c16d1f6c3106e392c9b1a0d3cbca1557f47232aa35e563",
+      "from": "data/topics/primary/olympiad.jsonl",
+      "to": "data/topics/primary/olympiad.jsonl"
+    },
+    {
+      "after_sha256": "2a6c1981d82602cad2e225cf8fdc98df1e7a6d255d860725f7db9568cc3ea5ed",
+      "before_sha256": "a316f23d8b06ccb7653dd62468099f19eead309b981ecdeb68a1166528e6c923",
+      "from": "data/topics/senior/a-level.jsonl",
+      "to": "data/topics/senior/a-level.jsonl"
+    },
+    {
+      "after_sha256": "c44411518b9bf21c27457a53d6f587f011bdcbfa593a3e5d90f5e9466cf8c726",
+      "before_sha256": "0f6ce17a79b07ebf3b6f9e8478f8cc8f17f67694672169a000ba90cc33711931",
+      "from": "data/topics/senior/exploration.jsonl",
+      "to": "data/topics/senior/exploration.jsonl"
+    },
+    {
+      "after_sha256": "02ba5d6af347f6df40e3cf3abfdb7602ab624358e99ba7e10a6b9a4594c48528",
+      "before_sha256": "40344eab1b1284056a077730f000e29830f9ac4776f45c3d5682d9b0f5d903f0",
+      "from": "data/topics/senior/g10.jsonl",
+      "to": "data/topics/senior/g10.jsonl"
+    },
+    {
+      "after_sha256": "7ffce0f4c1b352610a02849f735878f73e7067b5c8bc48c10676bd6f0f67cfd8",
+      "before_sha256": "e3b82bb77300f4ab417e59209cdcb3bc26ffdc0e62b197158b44ffb7d8e84df4",
+      "from": "data/topics/senior/g11.jsonl",
+      "to": "data/topics/senior/g11.jsonl"
+    },
+    {
+      "after_sha256": "399dcd21536812a8bcbf20b2c4670bcc52ad806defcaa597167d40593e621c3b",
+      "before_sha256": "491ef85571c459c727075485dfb5a9c368266448f5e1e48ea3a132973056d3e6",
+      "from": "data/topics/senior/g12.jsonl",
+      "to": "data/topics/senior/g12.jsonl"
+    }
+  ],
+  "operation": "normalize-v2",
+  "schema_version": 1,
+  "source_media_moved": false
+}

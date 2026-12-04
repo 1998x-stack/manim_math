@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Manim artifact",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "topic_ids",
+    "git_blob",
+    "path",
+    "kind",
+    "association_status",
+    "rights_status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^ART-[A-Za-z0-9-]+$"
+    },
+    "topic_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "git_blob": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "kind": {
+      "enum": [
+        "video",
+        "audio",
+        "image",
+        "document"
+      ]
+    },
+    "association_status": {
+      "enum": [
+        "legacy-unverified",
+        "reviewed"
+      ]
+    },
+    "rights_status": {
+      "enum": [
+        "unknown",
+        "owner",
+        "licensed",
+        "public-domain"
+      ]
+    }
+  }
+}

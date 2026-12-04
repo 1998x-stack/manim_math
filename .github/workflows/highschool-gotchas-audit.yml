@@ -8,7 +8,9 @@ on:
     paths:
       - '高中/**/*.py'
       - 'tools/audit_highschool_gotchas.py'
+      - 'scripts/audits/audit_highschool_gotchas.py'
       - 'tools/audit_junior_gotchas.py'
+      - 'scripts/audits/audit_junior_gotchas.py'
       - 'tools/tests/test_highschool_gotchas.py'
       - 'tools/repair_highschool_gotchas.py'
       - '.github/workflows/highschool-gotchas-audit.yml'
@@ -28,7 +30,11 @@ jobs:
           sparse-checkout: |
             /高中/**/*.py
             /tools/audit_highschool_gotchas.py
+            scripts/__init__.py
+            scripts/audits
             /tools/audit_junior_gotchas.py
+            scripts/__init__.py
+            scripts/audits
             /tools/repair_highschool_gotchas.py
             /tools/tests/test_highschool_gotchas.py
       - uses: actions/setup-python@v5

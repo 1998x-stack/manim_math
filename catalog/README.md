@@ -9,3 +9,5 @@
 ## 新知识库入口
 
 现行新增权威记录与词表位于 `data/topics/` 和 `data/taxonomy.json`，契约位于 `schemas/`。本目录保留既有分类示例、Prompt 索引与文档迁移引用；不与新数据双向自动同步。见 [data/README.md](../data/README.md)。
+
+旧画廊固定契约已收敛到 `data/legacy/gallery.json`；`assets/catalog.json` 由统一适配器生成。Topic v2 通过独立 Scene/Artifact 注册表维护双向关联；本目录不新增平行权威模型。

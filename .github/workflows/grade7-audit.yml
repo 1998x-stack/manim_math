@@ -5,12 +5,14 @@ on:
     paths:
       - '初中/七年级/**'
       - 'tools/audit_grade7.py'
+      - 'scripts/audits/audit_grade7.py'
       - 'tests/test_audit_grade7.py'
       - '.github/workflows/grade7-audit.yml'
   push:
     paths:
       - '初中/七年级/**'
       - 'tools/audit_grade7.py'
+      - 'scripts/audits/audit_grade7.py'
       - 'tests/test_audit_grade7.py'
       - '.github/workflows/grade7-audit.yml'
 
@@ -24,6 +26,8 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /tools/audit_grade7.py
+            scripts/__init__.py
+            scripts/audits
             /tests/test_audit_grade7.py
             /初中/七年级/**/*.py
             /初中/七年级/**/*.json

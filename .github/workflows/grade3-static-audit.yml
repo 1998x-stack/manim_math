@@ -5,6 +5,7 @@ on:
     paths:
       - '小学/三年级/**'
       - 'tools/audit_grade3.py'
+      - 'scripts/audits/audit_grade3.py'
       - 'tests/test_audit_grade3.py'
       - '.github/workflows/grade3-static-audit.yml'
   workflow_dispatch:
@@ -19,6 +20,8 @@ jobs:
           filter: blob:none
           sparse-checkout: |
             tools/audit_grade3.py
+            scripts/__init__.py
+            scripts/audits
             tests/test_audit_grade3.py
             小学/三年级/**/*.py
           sparse-checkout-cone-mode: false

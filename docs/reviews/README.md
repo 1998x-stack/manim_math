@@ -9,3 +9,8 @@
 | Filesystem policy | [文件系统与迁移约定](../engineering/filesystem-governance.md) | 判断何种文件允许清理、需保留兼容入口或禁止自动迁移。 |
 
 若需判断作品是否仍有问题，优先运行对应年级审计、数学测试与真实 Scene 渲染；不要将历史路径列表直接转换成当前删除清单。
+
+## 系统重构验收
+
+- [2026-12-04 深度重构与 301 项测试](deep-refactor-2026-12-04.md)
+- [2026-12-04 第一轮数据增量层](architecture-refactor-2026-12-04.md)

@@ -1,11 +1,11 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Manim topic v1",
+  "title": "Manim topic v2",
   "type": "object",
   "additionalProperties": false,
   "properties": {
     "schema_version": {
-      "const": 1
+      "const": 2
     },
     "id": {
       "type": "string",
@@ -64,14 +64,12 @@
     "curriculum": {
       "type": "object"
     },
-    "scene_candidates": {
-      "type": "array"
-    },
-    "artifacts": {
-      "type": "array"
-    },
     "math_review_status": {
-      "enum": ["not_reviewed", "reviewing", "reviewed"]
+      "enum": [
+        "not_reviewed",
+        "reviewing",
+        "reviewed"
+      ]
     },
     "classification_status": {
       "enum": [
@@ -106,6 +104,22 @@
       "items": {
         "type": "string"
       }
+    },
+    "scene_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^SCN-[A-Za-z0-9-]+$"
+      }
+    },
+    "artifact_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^ART-[A-Za-z0-9-]+$"
+      }
     }
   },
   "required": [
@@ -118,13 +132,13 @@
     "description",
     "source",
     "curriculum",
-    "scene_candidates",
-    "artifacts",
     "math_review_status",
     "classification_status",
     "legacy_ids",
     "legacy_paths",
     "prerequisite_ids",
-    "successor_ids"
+    "successor_ids",
+    "scene_ids",
+    "artifact_ids"
   ]
 }

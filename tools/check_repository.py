@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DOCS = ("README.md", "AGENTS.md", "docs/README.md", "docs/architecture/audit.md", "docs/architecture/architecture.md", "docs/architecture/categories.md", "docs/architecture/migration.md", "docs/engineering/scene-workflow.md", "docs/engineering/quality-gates.md", "skills/README.md", "catalog/README.md")
+DOCS = ("data/README.md", "videos/README.md", "scripts/README.md", "site/README.md", "docs/architecture/adr-0002-authority-and-delivery.md", "README.md", "AGENTS.md", "docs/README.md", "docs/architecture/audit.md", "docs/architecture/architecture.md", "docs/architecture/categories.md", "docs/architecture/migration.md", "docs/engineering/scene-workflow.md", "docs/engineering/quality-gates.md", "skills/README.md", "catalog/README.md")
 AGENTS = (".codex", ".opencode", ".claude", ".pi")
 
 

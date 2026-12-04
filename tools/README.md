@@ -44,3 +44,5 @@ python -m unittest tests.test_audit_primary_sources -v
 ## 知识库与单课生产
 
 `python tools/library.py check` 验证知识点 Schema、ID、依赖 DAG、派生视图、旧画廊兼容和作品清单；`views` 写派生 CSV；`scaffold <ID>` 查看目录，`--write` 创建单课 draft。实现归 `scripts/library/`，依赖见 `scripts/requirements.txt`。详见 [数据](../data/README.md)与[视频](../videos/README.md)。
+
+当前实现已按职责归 `scripts/library/` 和 `scripts/audits/`。旧审计 CLI/导入保留；完整数据驱动站点使用 `python tools/build_site.py`。`assets/build_catalog.py` 不再以目录猜选作为生产来源。当前设计见 [系统架构](../docs/architecture/architecture.md)。

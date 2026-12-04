@@ -11,6 +11,7 @@ not installed with sudo or Homebrew by this script. Run from any working directo
 from __future__ import annotations
 
 import argparse
+import keyword
 import ast
 import os
 import re
@@ -27,7 +28,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def inside_repo(path: str, *, must_exist: bool = True) -> Path:
     candidate = Path(path)
     candidate = (candidate if candidate.is_absolute() else ROOT / candidate).resolve()
-    if not candidate.is_relative_to(ROOT):
+    if not candidate.is_relative_to(ROOT.resolve()):
         raise ValueError(f"Path outside repository: {candidate}")
     if must_exist and not candidate.is_file():
         raise FileNotFoundError(candidate)
@@ -35,7 +36,7 @@ def inside_repo(path: str, *, must_exist: bool = True) -> Path:
 
 
 def validate_scene(source: Path, scene: str) -> None:
-    if not re.fullmatch(r"[A-Za-z_]\w*", scene, flags=re.ASCII):
+    if not scene.isidentifier() or keyword.iskeyword(scene):
         raise ValueError(f"Invalid Scene name: {scene!r}")
     tree = ast.parse(source.read_text(encoding="utf-8"), filename=str(source))
     classes = [node.name for node in tree.body if isinstance(node, ast.ClassDef)]

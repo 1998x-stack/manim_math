@@ -5,6 +5,7 @@ on:
     paths:
       - "初中/八年级/**"
       - "tools/audit_grade8.py"
+      - "scripts/audits/audit_grade8.py"
       - "tests/test_audit_grade8.py"
       - "tests/test_grade8_quadratic_contract.py"
       - "tests/test_grade8_pythagorean_math.py"
@@ -25,6 +26,8 @@ jobs:
           sparse-checkout: |
             /初中/八年级/**/*.py
             /tools/audit_grade8.py
+            scripts/__init__.py
+            scripts/audits
             /tests/test_audit_grade8.py
             /tests/test_grade8_quadratic_contract.py
             /tests/test_grade8_pythagorean_math.py

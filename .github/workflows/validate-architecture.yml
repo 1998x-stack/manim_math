@@ -8,6 +8,7 @@ on:
       - 'catalog/**'
       - 'data/**'
       - 'schemas/**'
+      - 'site/**'
       - 'scripts/**'
       - 'videos/**/publication.json'
       - 'videos/**/*.md'
@@ -49,15 +50,19 @@ jobs:
             .claude/skills
             assets/catalog.json
             assets/build_catalog.py
+            assets/index.html
             catalog
             data
             schemas
+            site
             scripts
             videos
             !videos/*.mp4
             docs
             skills
             tools
+            scripts/__init__.py
+            scripts/audits
             tests
             README.md
             AGENTS.md
@@ -140,3 +145,7 @@ jobs:
       - run: python tools/audit_catalog.py --skip-file-check
       - run: python tools/legacy_contract.py --expect-count 534
       - run: python -m unittest discover -s tests -p 'test_*.py' -v
+      - run: python tools/build_site.py
+      - run: python -m pip install -r tests/requirements-browser.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: python tests/browser_library_smoke.py --site _site

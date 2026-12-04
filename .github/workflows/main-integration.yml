@@ -84,7 +84,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Install lightweight mathematics dependency
-        run: python -m pip install numpy==1.26.4
+        run: python -m pip install numpy==1.26.4 -r scripts/requirements.txt
       - name: Repository unit and contract suite
         run: python -m unittest discover -s tests -p 'test_*.py' -v
       - name: Historical tooling regression suite

@@ -5,6 +5,7 @@ on:
     paths:
       - '小学/四年级/**'
       - 'tools/audit_grade4.py'
+      - 'scripts/audits/audit_grade4.py'
       - 'tests/test_grade4_column_multiplication.py'
       - '.github/workflows/grade4-source-audit.yml'
   workflow_dispatch:

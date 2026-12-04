@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "moves": [
+    {
+      "from": "tools/audit_catalog.py",
+      "to": "scripts/audits/audit_catalog.py",
+      "old_entrypoint_retained": true,
+      "before_sha256": "08ea33827b9b396dabbedb732f222377bb3a63d7fe2337dd4772d2d9776039f8",
+      "implementation_sha256": "16f5531ad2f8070270ef625a0b02f1974d008992a2d00457a86bac791cca3158",
+      "behavior_change": "repository root depth and package-relative import only"
+    },
+    {
+      "from": "tools/audit_curriculum.py",
+      "to": "scripts/audits/audit_curriculum.py",
+      "old_entrypoint_retained": true,
+      "before_sha256": "9c7dc8e03652a50c360f01631437e5874e265a06cc180a42c5b32df007d8d145",
+      "implementation_sha256": "a6463de88174f43a819e7b5ec35b235873b5db4f6b35666be219d0959aba8e99",
+      "behavior_change": "repository root depth and package-relative import only"
+    },
+    {
+      "from": "tools/audit_gaoyi.py",
+      "to": "scripts/audits/audit_gaoyi.py",
+      "old_entrypoint_retained": true,
+      "before_sha256": "a839a68a924d7197febb623ce7ee46bcc3ebb4dfe7832cf4bf546cbe3e744b7f",
+      "implementation_sha256": "a3a60011f9e3a68a590755c076ada9ad0a823ed30283921c8c29d3c47b45bee3",
+      "behavior_change": "repository root depth and package-relative import only"
+    },
+    {
+      "from": "tools/audit_grade11.py",
+      "to": "scripts/audits/audit_grade11.py",
+      "old_entrypoint_retained": true,
+      "before_sha256": "4f5c47c4589365cffa5b0f6944c6967be2ec6ac9edba5f92d93206511a443856",
+      "implementation_sha256": "1c30aa037c9a1f4ea54792127a14f69a6714705cf033da5294e51825d18c54ab",
+      "behavior_change": "repository root depth and package-relative import only"
+    },
+    {
+      "from": "tools/audit_grade2.py",
+      "to": "scripts/audits/audit_grade2.py",
+      "old_entrypoint_retained": true,
+      "before_sha256": "63a0380c3d58b4435d0e8df66c0eee2e73a3174678cda64280bda826cb59c4b4",
+      "implementation_sha256": "2fdce866c44728938fcb95630c8a928147fcb247030996d57be060d5250eea9f",
+      "behavior_change": "repository root depth and package-relative import only"
+    },
+    {
+      "from": "tools/audit_grade3.py",
+      "to": "scripts/audits/audit_grade3.py",
+      "old_entrypoint_retained": true,
+      "before_sha256": "c48dcce7e40d25ae7b7e91d37f6193180fe6699c9015e300869f9bed41218ecb",
+      "implementation_sha256": "55ec9cc126a9afeeee57528911e2edce3df2ef77c9963998fd1121c39f4633c1",
+      "behavior_change": "repository root depth and package-relative import only"
+    },
+    {
+      "from": "tools/audit_grade4.py",
+      "to": "scripts/audits/audit_grade4.py",
+      "old_entrypoint_retained": true,
+      "before_sha256": "f48bad57a8f6f47fc8878eb1a30b340b3f8065dd6b55201f22898811b6accfa6",
+      "implementation_sha256": "686b8f0ecb13787d9e9f672e9d46289ba7c84446dae64101df2ac9e71abcb714",
+      "behavior_change": "repository root depth and package-relative import only"
+    },
+    {
+      "from": "tools/audit_grade6.py",
+      "to": "scripts/audits/audit_grade6.py",
+      "old_entrypoint_retained": true,
+      "before_sha256": "7b2b4569e65e16b67a918f938dba1c31deb0ec32121ea3e6d774b8a47fb1866b",
+      "implementation_sha256": "b2eea6624a61b87095a64db037f6777f6503d4fb7338469fcac4c8ada7ac5ea7",
+      "behavior_change": "repository root depth and package-relative import only"
+    },
+    {
+      "from": "tools/audit_grade7.py",
+      "to": "scripts/audits/audit_grade7.py",
+      "old_entrypoint_retained": true,
+      "before_sha256": "20c4cf372a0c281420616a885b70bbe6a26e16421e46e6436e80f97cbba84dbc",
+      "implementation_sha256": "4059f4c029954c73aeeaf414c8e4bb6363cfdf6da9abfc070b4a5f8385139433",
+      "behavior_change": "repository root depth and package-relative import only"
+    },
+    {
+      "from": "tools/audit_grade8.py",
+      "to": "scripts/audits/audit_grade8.py",
+      "old_entrypoint_retained": true,
+      "before_sha256": "edb6f5d7aa723ef2b4b1436819e4631e107fc402a835146afc95cffc2ff5a90a",
+      "implementation_sha256": "a6c1ced359f59e2316773fba99db3c36ccd8f1a98373c4730a42debf1aaa11b2",
+      "behavior_change": "repository root depth and package-relative import only"
+    },
+    {
+      "from": "tools/audit_grade9.py",
+      "to": "scripts/audits/audit_grade9.py",
+      "old_entrypoint_retained": true,
+      "before_sha256": "b168173ffe8d3befc4216452eb2df3cdf9cd812be1af18e1b312d13b499c87e4",
+      "implementation_sha256": "44449b270bff8744e6a86b7c91ab60e56ac3b5a52cac3e31939aa25f91ece8ed",
+      "behavior_change": "repository root depth and package-relative import only"
+    },
+    {
+      "from": "tools/audit_grade_one.py",
+      "to": "scripts/audits/audit_grade_one.py",
+      "old_entrypoint_retained": true,
+      "before_sha256": "f4213dc7b7432e7dc640b0efef76b9b5f4071696da6793d4da71da1c8e083a3c",
+      "implementation_sha256": "d75135e66042c4ce679cf26c88e5416817b633791639bd7e62503def2d8b6c95",
+      "behavior_change": "repository root depth and package-relative import only"
+    },
+    {
+      "from": "tools/audit_highschool_gotchas.py",
+      "to": "scripts/audits/audit_highschool_gotchas.py",
+      "old_entrypoint_retained": true,
+      "before_sha256": "ff4550963b862680ee85799c039ab5e007b6c476eb85555661a10b2f5a221f8d",
+      "implementation_sha256": "5b271d95d65abc1293ff98a818cfe1bb007610a905e749502af6abf3269e761a",
+      "behavior_change": "repository root depth and package-relative import only"
+    },
+    {
+      "from": "tools/audit_junior_gotchas.py",
+      "to": "scripts/audits/audit_junior_gotchas.py",
+      "old_entrypoint_retained": true,
+      "before_sha256": "930cf878fcade398a4f3cbf9183f7b5f6ef9cac989bec1eeb51e4f83babbf6d5",
+      "implementation_sha256": "fa061d3db81db805e1dd84c89ee85e70cb15b745fe3d177ae4bb0c657a60f339",
+      "behavior_change": "repository root depth and package-relative import only"
+    },
+    {
+      "from": "tools/audit_primary_sources.py",
+      "to": "scripts/audits/audit_primary_sources.py",
+      "old_entrypoint_retained": true,
+      "before_sha256": "fbc07df7e92d1445d616c00c233ed471310c7334dd8fff37c4c8fba12883f84e",
+      "implementation_sha256": "784d5229294f25f6b8c2a0ddcf91f179b20ae57ad5a522ea905a2170db11186f",
+      "behavior_change": "repository root depth and package-relative import only"
+    },
+    {
+      "from": "tools/check_grade5.py",
+      "to": "scripts/audits/check_grade5.py",
+      "old_entrypoint_retained": true,
+      "before_sha256": "fd06efabad1db9c19c125830883ec5be5a3b828723436e68fef683b977d99574",
+      "implementation_sha256": "dc114b4a6b384364f3da7cc6c75fb684751b30312bb409cb8ac021db4d758a07",
+      "behavior_change": "repository root depth and package-relative import only"
+    }
+  ]
+}

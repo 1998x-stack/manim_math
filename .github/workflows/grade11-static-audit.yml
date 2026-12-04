@@ -5,6 +5,7 @@ on:
     paths:
       - '高中/高二/**'
       - 'tools/audit_grade11.py'
+      - 'scripts/audits/audit_grade11.py'
       - 'tests/test_audit_grade11.py'
       - '.github/workflows/grade11-static-audit.yml'
   workflow_dispatch:
@@ -19,6 +20,8 @@ jobs:
           filter: blob:none
           sparse-checkout: |
             tools/audit_grade11.py
+            scripts/__init__.py
+            scripts/audits
             tests/test_audit_grade11.py
             高中/高二/**/*.py
             高中/高二/第二学期/第十三章-复数/004复数的平方根与立方根/description.json
