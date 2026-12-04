@@ -5,3 +5,7 @@
 - [`documentation-moves.json`](documentation-moves.json)：本次整理的原路径与目标路径清单；旧位置保持跳转入口，原始内容在新路径。
 
 现有画廊仍由 `assets/build_catalog.py` 生成 `assets/catalog.json`。不要把两个 JSON 结构混用；启用新 schema 之前先做旧 ID、新 ID、视频 URL 和课程数量的完整映射及前端兼容测试。
+
+## 新知识库入口
+
+现行新增权威记录与词表位于 `data/topics/` 和 `data/taxonomy.json`，契约位于 `schemas/`。本目录保留既有分类示例、Prompt 索引与文档迁移引用；不与新数据双向自动同步。见 [data/README.md](../data/README.md)。

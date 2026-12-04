@@ -1,0 +1,12 @@
+﻿id,title,stage,track,domain,legacy_ids,video_directory
+EXT-EXP-monty-hall,三扇门，换不换？,cross-level,exploration,probability,[],videos/cross-level/exploration/EXT-EXP-monty-hall/zh-CN/douyin
+JUN-G08-S2-C23-001,事件的分类,junior,g08,probability,"[""e3a3c42268""]",videos/junior/g08/JUN-G08-S2-C23-001/zh-CN/douyin
+JUN-G08-S2-C23-002,概率的定义与计算,junior,g08,probability,"[""2fd456052e""]",videos/junior/g08/JUN-G08-S2-C23-002/zh-CN/douyin
+JUN-G08-S2-C23-003,列举法求概率,junior,g08,probability,"[""305b0c0138""]",videos/junior/g08/JUN-G08-S2-C23-003/zh-CN/douyin
+JUN-G08-S2-C23-004,频率与概率的关系,junior,g08,probability,"[""a3e7adc7c2""]",videos/junior/g08/JUN-G08-S2-C23-004/zh-CN/douyin
+PRI-G06-S2-C04-003,可能性(概率的初步),primary,g06,probability,"[""c01d77a5f9""]",videos/primary/g06/PRI-G06-S2-C04-003/zh-CN/douyin
+SEN-G12-S2-C17-001,随机事件与概率,senior,g12,probability,"[""823a5c1533""]",videos/senior/g12/SEN-G12-S2-C17-001/zh-CN/douyin
+SEN-G12-S2-C17-002,古典概型,senior,g12,probability,"[""6a27719988""]",videos/senior/g12/SEN-G12-S2-C17-002/zh-CN/douyin
+SEN-G12-S2-C17-003,频率与概率,senior,g12,probability,"[""594827a285""]",videos/senior/g12/SEN-G12-S2-C17-003/zh-CN/douyin
+SEN-G12-S2-C17-004,事件的关系与运算,senior,g12,probability,"[""98c2386c68""]",videos/senior/g12/SEN-G12-S2-C17-004/zh-CN/douyin
+SEN-G12-S2-C17-005,条件概率与独立事件,senior,g12,probability,"[""cad13cc7bc""]",videos/senior/g12/SEN-G12-S2-C17-005/zh-CN/douyin

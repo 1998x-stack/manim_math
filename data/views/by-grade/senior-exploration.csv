@@ -1,0 +1,5 @@
+﻿id,title,stage,track,domain,legacy_ids,video_directory
+EXT-EXP-complex-rotation,复数乘法 = 平面旋转？,senior,exploration,complex,[],videos/senior/exploration/EXT-EXP-complex-rotation/zh-CN/douyin
+EXT-EXP-koch-snowflake,无限周长，有限面积？,senior,exploration,exploration,[],videos/senior/exploration/EXT-EXP-koch-snowflake/zh-CN/douyin
+EXT-GEO-ellipse-chord-midpoint,椭圆弦中点,senior,exploration,analytic_geometry,[],videos/senior/exploration/EXT-GEO-ellipse-chord-midpoint/zh-CN/douyin
+EXT-GEO-ellipse-reflection,椭圆焦点反射性质,senior,exploration,analytic_geometry,[],videos/senior/exploration/EXT-GEO-ellipse-reflection/zh-CN/douyin

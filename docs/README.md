@@ -4,6 +4,7 @@
 
 | 主题 | 入口 | 阅读时机 |
 | --- | --- | --- |
+| 当前数据与生产架构 | [知识库与作品分离](architecture/library-architecture.md)、[权威数据](../data/README.md)、[视频作品](../videos/README.md)、[脚本职责](../scripts/README.md) | 本次已实现的新体系、兼容边界与未迁移实物 |
 | 仓库结构 | [文件与交付物地图](engineering/repository-map.md)、[文件系统分类与清理规则](engineering/filesystem-governance.md) | 分辨课程、源码、Prompt、视频和生成器的职责；确定文件能否安全迁移或删除 |
 | 小学第七批 Scene 去重 | [四门六年级课程真实教学优化与旧 Scene 删除映射](engineering/primary-scene-deduplication-batch7.md) | 不等式数轴、圆的认识、有理数与整除数学回归 |
 | 小学第六批 Scene 去重 | [五课模板重写、删除旧 Scene 与媒体兼容说明](engineering/primary-scene-deduplication-batch6.md) | 方程组、不等式、正比例、抽屉原理真实教学内容与回归验证 |

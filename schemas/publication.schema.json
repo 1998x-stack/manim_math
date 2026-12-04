@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Manim publication v1",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "topic_id": {
+      "type": "string"
+    },
+    "language": {
+      "enum": [
+        "zh-CN",
+        "en"
+      ]
+    },
+    "platform": {
+      "enum": [
+        "douyin",
+        "xiaohongshu",
+        "wechat"
+      ]
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "reviewing",
+        "published"
+      ]
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source",
+          "class"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "source": {
+            "type": "string"
+          },
+          "class": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "role",
+          "path",
+          "sha256"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "role": {
+            "enum": [
+              "preview",
+              "raw",
+              "final",
+              "poster",
+              "subtitle"
+            ]
+          },
+          "path": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    "checks": {
+      "type": "object",
+      "required": [
+        "math",
+        "render",
+        "visual",
+        "media"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "math": {
+          "enum": [
+            "pass",
+            "fail",
+            "not_run",
+            "blocked"
+          ]
+        },
+        "render": {
+          "enum": [
+            "pass",
+            "fail",
+            "not_run",
+            "blocked"
+          ]
+        },
+        "visual": {
+          "enum": [
+            "pass",
+            "fail",
+            "not_run",
+            "blocked"
+          ]
+        },
+        "media": {
+          "enum": [
+            "pass",
+            "fail",
+            "not_run",
+            "blocked"
+          ]
+        }
+      }
+    },
+    "review_evidence": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "published_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T.*$",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "schema_version",
+    "topic_id",
+    "language",
+    "platform",
+    "status",
+    "scenes",
+    "artifacts",
+    "checks",
+    "review_evidence",
+    "published_at"
+  ]
+}

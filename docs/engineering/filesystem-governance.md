@@ -1,5 +1,7 @@
 # Repository filesystem · 分类与治理规则
 
+当前已实现的数据与作品分离见[知识库架构](../architecture/library-architecture.md)；下文保留原有架构/迁移记录。新生产数据使用 `data/`，旧课程和媒体路径保持兼容。
+
 > **STATUS / Incremental refactor** · 基线 `main@ffbf2236a46eb0755f516cda5e5d1a6bc24c1498` · 本文件记录可执行的归档与迁移规则，不表示全量课程代码、视频或许可证已获验证。
 
 ## 01 / 一级目录分类

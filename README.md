@@ -4,6 +4,16 @@
 
 > 本仓库不是一个已经完成迁移的 Python 包，也不保证全部历史场景可直接在任意 Manim 版本运行。数学正确性、中文字体、布局和最终视频均需要针对具体 Scene 验证。
 
+## 知识库与作品生产入口
+
+已按 math-notes 的设计增加权威 JSONL、派生视图、稳定知识点 ID 和独立视频作品清单。当前 675 条记录：661 个共享知识点 ID 与 14 个旧画廊待审条目；534 个旧画廊 ID 保留。详见[当前架构](docs/architecture/library-architecture.md)、[数据契约](data/README.md)、[视频目录](videos/README.md)、[脚本分工](scripts/README.md)。历史视频保持原路径。
+
+```bash
+python -m pip install -r scripts/requirements.txt
+python tools/library.py check
+python tools/library.py scaffold JUN-G07-S1-C09-001  # 查看单课目录；--write 创建 draft
+```
+
 ## 快速导航
 
 | 你要做什么 | 从这里开始 |
@@ -22,7 +32,11 @@
 小学/ 初中/ 高中/            # 现有课程路径：学段、年级、学期、章节、知识点
 external/                   # 不按单一年级归档的独立专题
 assets/                     # 画廊页面、索引生成器和当前 catalog.json
-catalog/                    # 分类词表、目标 Topic 示例、文档迁移清单
+data/                       # 权威知识点、词表、派生视图与旧路径映射
+schemas/                    # 知识点与作品清单 JSON Schema
+videos/                     # 新作品按学段/年级/ID/语言/平台组织；保留旧文件
+scripts/                    # 数据与生产实现；tools/ 保持稳定命令入口
+catalog/                    # 历史分类词表、示例和兼容迁移清单
 docs/                       # 架构、课程、Prompt、数学参考、工程说明
 skills/source/              # AI Skills 唯一维护入口
 .codex/skills/              # Codex 的独立可读取镜像
@@ -30,7 +44,7 @@ skills/source/              # AI Skills 唯一维护入口
 .claude/skills/             # Claude 的独立可读取镜像
 .pi/skills/                 # Pi 的独立可读取镜像
 tools/                      # 结构检查、索引审计、Skills 同步
-files/ videos/              # 历史混合文件和媒体；不等于统一的新产物目录
+files/                      # 历史混合输入和媒体；新产物见 videos/README.md
 ```
 
 一个已存在的知识点目录可能含有 `description.json`、`prompt.md`、`storyboard.md`、`*.py`、`*.mp4` 和 `*_finish.mp4`，也可能不完整。职责分别为知识点描述、历史生成要求、分镜、场景源码、原始视频和后期成片；**不可依赖文件顺序、名称推断内容已经完成或验证通过**。详细约定见[文件与交付物地图](docs/engineering/repository-map.md)。

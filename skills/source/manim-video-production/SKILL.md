@@ -63,3 +63,7 @@ python scripts/check_manifest.py path/to/manifest.json
 分别报告 `math_claims`、`syntax`、`ast`、`lesson_unit_tests`、`geometry_json`（若适用）、`runtime_checkpoints`、`manim_render`、`frame_review`、`ffprobe`、`audio_review`，每项标记 `pass/fail/not_run/blocked`，附实际版本、类名、命令、日志/图像路径与剩余风险。无课内数学测试、未发生真实渲染或仅有旧 MP4 时，**不可**写“完整通过”。
 
 必须修复：不成立的数学结论或错位标签；嵌套 `self.play(self.play(...))`、空动画实参和错误对象引用；有确凿版本依据的不支持 API；默认 TeX 中中文/Unicode 度数导致的编译问题（已实测 ctex 除外）；运行时对象越出实际安全区、零宽动态曲线、未授权音轨替换、未经授权覆盖和清理。保守竖屏安全区为 `x∈[-4,4]`、`y∈[-7,7]`，必须对实际标题、公式、主要图形分别检查，并根据平台 UI 重新评估。对动态帧、字幕和数学证明的人工审查不可用一个自动化 `pass` 代替。
+
+## 本仓库知识库适配（可选）
+
+在 manim_math 中处理稳定 ID、`data/` 或新视频作品时，读取 [references/library-adapter.md](references/library-adapter.md)。这是仓库适配层，不是独立复制本 Skill 的必需依赖。

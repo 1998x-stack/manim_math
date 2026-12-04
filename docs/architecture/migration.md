@@ -1,5 +1,7 @@
 # 路径整理、迁移与回退
 
+当前已实现的数据与作品分离见[知识库架构](library-architecture.md)；下文保留原有架构/迁移记录。新生产数据使用 `data/`，旧课程和媒体路径保持兼容。
+
 ## 已实施（文档阶段）
 
 将原有 `docs/` 混合文档按 `curriculum/`、`prompts/`、`math/geometry/`、`engineering/references/` 分组；旧路径保留指向新路径的 Markdown 入口。原文件内容采用原 blob SHA 引用，避免迁移时意外修改内容。新增 `docs/README.md` 提供分类索引。历史 `.skill` 文件暂保留在 `skills/`，以免影响已有用户安装方式。

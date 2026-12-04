@@ -31,3 +31,7 @@ python -m unittest discover -s tests -p 'test_skill_bundles.py' -v
 ```
 
 `check` 为只读；没有运行的数学证明、动态帧、Manim 渲染、媒体验收均标记 `not_run`，不能以静态成功替代视频制作完成。任何迁移不能覆盖原始课程 Prompt、既有 MP4、音乐或旧公开 URL。
+
+## 数据与作品对接
+
+两个入口均提供按需加载的 `references/library-adapter.md`，对接 `data/topics/`、`tools/library.py` 和单课 `publication.json`；保持包的独立复制能力。新作品不再以文件名或 `_finish` 后缀作为生产状态。

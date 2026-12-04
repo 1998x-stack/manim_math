@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Manim topic v1",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9-]+$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "stage": {
+      "enum": [
+        "primary",
+        "junior",
+        "senior",
+        "cross-level"
+      ]
+    },
+    "track": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "domain": {
+      "type": "string"
+    },
+    "description": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "repository",
+        "commit",
+        "path",
+        "sha256"
+      ],
+      "properties": {
+        "repository": {
+          "type": "string"
+        },
+        "commit": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "path": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "curriculum": {
+      "type": "object"
+    },
+    "scene_candidates": {
+      "type": "array"
+    },
+    "artifacts": {
+      "type": "array"
+    },
+    "math_review_status": {
+      "enum": ["not_reviewed", "reviewing", "reviewed"]
+    },
+    "classification_status": {
+      "enum": [
+        "proposed",
+        "reviewed"
+      ]
+    },
+    "legacy_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "legacy_paths": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "prerequisite_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "successor_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "title",
+    "stage",
+    "track",
+    "domain",
+    "description",
+    "source",
+    "curriculum",
+    "scene_candidates",
+    "artifacts",
+    "math_review_status",
+    "classification_status",
+    "legacy_ids",
+    "legacy_paths",
+    "prerequisite_ids",
+    "successor_ids"
+  ]
+}

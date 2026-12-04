@@ -1,0 +1,13 @@
+﻿id,title,stage,track,domain,legacy_ids,video_directory
+EXT-EXP-monty-hall,三扇门，换不换？,cross-level,exploration,probability,[],videos/cross-level/exploration/EXT-EXP-monty-hall/zh-CN/douyin
+EXT-EXP-odd-squares,奇数为什么能拼出正方形？,cross-level,exploration,arithmetic,[],videos/cross-level/exploration/EXT-EXP-odd-squares/zh-CN/douyin
+EXT-EXP-pascal-fractal,杨辉三角形里有分形？,cross-level,exploration,combinatorics,[],videos/cross-level/exploration/EXT-EXP-pascal-fractal/zh-CN/douyin
+EXT-GEO-brocard-points,布洛卡点,cross-level,exploration,plane_geometry,[],videos/cross-level/exploration/EXT-GEO-brocard-points/zh-CN/douyin
+EXT-GEO-ceva-theorem,塞瓦定理,cross-level,exploration,plane_geometry,[],videos/cross-level/exploration/EXT-GEO-ceva-theorem/zh-CN/douyin
+EXT-GEO-euler-line,欧拉线,cross-level,exploration,plane_geometry,[],videos/cross-level/exploration/EXT-GEO-euler-line/zh-CN/douyin
+EXT-GEO-gergonne-point,热尔岗点,cross-level,exploration,plane_geometry,[],videos/cross-level/exploration/EXT-GEO-gergonne-point/zh-CN/douyin
+EXT-GEO-lemoine-point,勒莫恩点（对称中线交点）,cross-level,exploration,plane_geometry,[],videos/cross-level/exploration/EXT-GEO-lemoine-point/zh-CN/douyin
+EXT-GEO-monge-circle,蒙日圆,cross-level,exploration,plane_geometry,[],videos/cross-level/exploration/EXT-GEO-monge-circle/zh-CN/douyin
+EXT-GEO-napoleon-point,拿破仑点,cross-level,exploration,plane_geometry,[],videos/cross-level/exploration/EXT-GEO-napoleon-point/zh-CN/douyin
+EXT-GEO-simson-line,西姆松线,cross-level,exploration,plane_geometry,[],videos/cross-level/exploration/EXT-GEO-simson-line/zh-CN/douyin
+EXT-GEO-spieker-point,Spieker 中心,cross-level,exploration,plane_geometry,[],videos/cross-level/exploration/EXT-GEO-spieker-point/zh-CN/douyin

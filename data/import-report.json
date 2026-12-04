@@ -1,0 +1,29 @@
+{
+  "fallback_ids": 14,
+  "file_roles": {
+    "agent-workflow": 1756,
+    "documentation": 78,
+    "engineering": 150,
+    "legacy-gallery": 3,
+    "legacy-input": 119,
+    "legacy-media": 1054,
+    "legacy-model": 6,
+    "lesson-input": 1689,
+    "lesson-test": 120,
+    "repository-entry": 10,
+    "scene-source": 621
+  },
+  "legacy_gallery_count": 534,
+  "manim_commit": "313f1c0b2265640651795ec4ea65b91886c6ffb3",
+  "notes_commit": "5f60b7c10d714e39ddf219bb686ffa17854179ce",
+  "policy": "Fixed math-notes snapshot, only records originating in manim_math; descriptions retain note editorial provenance. Dependencies unimported; empty means unknown. Media not read, moved, rendered or verified.",
+  "schema_version": 1,
+  "shared_note_ids": 661,
+  "stages": {
+    "cross-level": 26,
+    "junior": 203,
+    "primary": 325,
+    "senior": 121
+  },
+  "topic_count": 675
+}

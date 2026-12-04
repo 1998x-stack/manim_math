@@ -38,11 +38,15 @@ def category(parts: tuple[str, ...]) -> str:
         return "independent-topics"
     if head in {"assets", "catalog"}:
         return "catalog-and-publication"
-    if head in {"tools", "tests", ".github"}:
+    if head in {"tools", "scripts", "tests", ".github"}:
         return "engineering"
+    if head in {"data", "schemas"}:
+        return "data-and-contracts"
+    if head == "videos" and len(parts) > 2:
+        return "video-publications"
     if head == "docs":
         return "documentation"
-    if head in {"skills", ".codex", ".opencode", ".claude"}:
+    if head in {"skills", ".codex", ".opencode", ".claude", ".pi"}:
         return "agent-skills"
     if head in {"files", "videos"}:
         return "legacy-resources"

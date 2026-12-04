@@ -1,0 +1,32 @@
+{
+  "domains": {
+    "algebra": "代数与方程",
+    "algorithms": "算法",
+    "analytic_geometry": "解析几何",
+    "arithmetic": "数与运算",
+    "calculus": "微积分",
+    "combinatorics": "组合与计数",
+    "complex": "复数",
+    "exploration": "数学探索",
+    "functions": "函数与数列",
+    "logic": "集合与逻辑",
+    "matrix": "矩阵与行列式",
+    "measurement": "量与计量",
+    "mechanics": "力学",
+    "modeling": "应用与建模",
+    "number_theory": "数论",
+    "plane_geometry": "平面几何",
+    "probability": "概率",
+    "solid_geometry": "立体几何",
+    "statistics": "统计",
+    "trigonometry": "三角学",
+    "vectors": "向量"
+  },
+  "schema_version": 1,
+  "stages": {
+    "cross-level": "跨学段",
+    "junior": "初中",
+    "primary": "小学",
+    "senior": "高中"
+  }
+}

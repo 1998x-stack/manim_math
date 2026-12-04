@@ -52,3 +52,7 @@ python scripts/check_moves.py /path/to/moves.json --root /path/to/repo
 ## 强制交付契约
 
 每课输出包含 source 路径、哈希、stage/grade/semester、真实 problem 信息、变量及默认值、conflicts、math_spec、storyboard、Python Scene 和独立数学测试（如实现）、可选 geometry_spec、验证矩阵。矩阵中每项仅能为 pass/fail/not_run/blocked；缺失渲染不允许声称完成 MP4。数学推导正确、字形可读、9:16 画幅、对象生命周期、实际媒体检查和版权是彼此独立的门禁。
+
+## 本仓库知识库适配（可选）
+
+在 manim_math 中处理稳定 ID、`data/` 或新视频作品时，读取 [references/library-adapter.md](references/library-adapter.md)。这是仓库适配层，不是独立复制本 Skill 的必需依赖。

@@ -6,6 +6,12 @@ on:
     paths:
       - 'docs/**'
       - 'catalog/**'
+      - 'data/**'
+      - 'schemas/**'
+      - 'scripts/**'
+      - 'videos/**/publication.json'
+      - 'videos/**/*.md'
+      - 'videos/**/*.py'
       - 'skills/**'
       - '.codex/skills/**'
       - '.opencode/skills/**'
@@ -44,6 +50,11 @@ jobs:
             assets/catalog.json
             assets/build_catalog.py
             catalog
+            data
+            schemas
+            scripts
+            videos
+            !videos/*.mp4
             docs
             skills
             tools
@@ -123,6 +134,8 @@ jobs:
       # Probability math regression tests use NumPy, but do not import Manim.
       - run: python -m pip install numpy==1.26.4
       - run: python tools/sync_skills.py --check
+      - run: python -m pip install -r scripts/requirements.txt
+      - run: python tools/library.py check
       - run: python tools/check_repository.py
       - run: python tools/audit_catalog.py --skip-file-check
       - run: python tools/legacy_contract.py --expect-count 534

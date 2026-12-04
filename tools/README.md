@@ -40,3 +40,7 @@ python -m unittest tests.test_audit_primary_sources -v
 
 \n小学多 Scene 影子检查（只读，不更新既有作品）：\n\n```bash\npython -m tools.primary_scene_shadow --output /tmp/manim-primary-scene-shadow.json\npython -m unittest tests.test_primary_scene_shadow -v\n```\n\n审核队列：[多源码知识点最新审核队列](../docs/engineering/primary-scene-review-queue.md)。只有完整 Python 源码检出时才可使用 `--require-complete` 作为全量检查。\n
 详细迁移规则：[文件系统分类治理](../docs/engineering/filesystem-governance.md) · [验收门禁](../docs/engineering/quality-gates.md)。
+
+## 知识库与单课生产
+
+`python tools/library.py check` 验证知识点 Schema、ID、依赖 DAG、派生视图、旧画廊兼容和作品清单；`views` 写派生 CSV；`scaffold <ID>` 查看目录，`--write` 创建单课 draft。实现归 `scripts/library/`，依赖见 `scripts/requirements.txt`。详见 [数据](../data/README.md)与[视频](../videos/README.md)。
